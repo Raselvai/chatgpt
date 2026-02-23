@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+button:focus, input:focus, textarea:focus {
+	outline: 0;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: #74AA9C;
+}
+
+.container {
+	max-width: 1230px !important;
+}
+
+.chatgpt_wrapper {
+	padding: 80px 0;
+}
+
+.chatgpt_wrapper h2 {
+    font-size: 45px;
+    font-weight: 700;
+    text-align: center;
+    color: #ffffff;
+    margin: 0;
+    padding-bottom: 30px;
+    text-shadow: 2px 2px 2px #947b7b;
+}
+
+.chatgpt_wrapper h2 span {
+	  color: orange;
+}
+
+.chatgpt_wrapper .chatgpt_item {
+    margin-top: 30px;
+    background: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+.chatgpt_wrapper .chatgpt_item figure {
+	  width: 100%;
+	  height: 100%;
+	  overflow: hidden;
+	  position: relative;
+}
+
+.chatgpt_wrapper .chatgpt_item figure img {
+    width: 100%;
+    height: 310px;
+    object-fit: cover;
+    transition: 0.4s all ease-in-out;
+}
+
+.chatgpt_wrapper .chatgpt_item:hover figure img {
+	  transform: scale(1.10);
+}
+
+.chatgpt_wrapper .chatgpt_item .chatgpt_content {
+    padding: 25px;
+    text-align: center;
+}
+
+.chatgpt_wrapper .chatgpt_item .chatgpt_content h3 {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.chatgpt_wrapper .chatgpt_item .chatgpt_content h3 a {
+	  color: #000000;
+	  text-decoration: none;
+	  transition: 0.4s all ease-in-out;
+}
+
+.chatgpt_wrapper .chatgpt_item .chatgpt_content h3 a:hover {
+	  color: orange;
+}
+
+.chatgpt_wrapper .chatgpt_item .chatgpt_content p {
+    font-size: 15px;
+    color: #4c4c4c;
+}
+
+.chatgpt_wrapper .chatgpt_item .chatgpt_content ul {
+    list-style: none;
+    margin: 0;
+}
+
+.chatgpt_wrapper .chatgpt_item .chatgpt_content ul li {
+	  display: inline-block;
+}
+
+.chatgpt_wrapper .chatgpt_item .chatgpt_content ul li a {
+    color: #74AA9C;
+    font-size: 18px;
+    margin: 0 7px;
+    transition: 0.4s all ease-in-out;
+}
+
+.chatgpt_wrapper .chatgpt_item .chatgpt_content ul li a:hover {
+	  opacity: 0.7;
+	  color: orange;
+}
